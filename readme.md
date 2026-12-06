@@ -290,6 +290,7 @@ A curated list of tools, equipment, instruments, and software across the breadth
 - [Perfect Corp (YouCam)](https://www.perfectcorp.com) - Beauty and jewelry AR platform deployed across retail brands.
 - [Tangiblee](https://www.tangiblee.com) - Enterprise AR and 3D try-on used by retailers including Pandora.
 - [TryonJewel](https://www.tryonjewel.com) - AR try-on platform focused specifically on jewelry.
+- [Ateliq](https://ateliq.co/virtual-try-on/) - Jewellery try-on in store on a counter screen and on a brand's website.
 
 ### Provenance & Authentication
 
